@@ -1,0 +1,11 @@
+# Void Protocol - Station Configuration File
+# Format: ROOM_NAME|ENEMY_NAME|ENEMY_HEALTH|ITEM_NAME|ITEM_EFFECT|ITEM_VALUE
+# ITEM_EFFECT options: HEAL, DAMAGE_BOOST, SHIELD
+# ITEM_VALUE = numeric value of the effect
+
+Airlock Bay|Patrol Drone|40|Oxygen Canister|HEAL|25
+Research Lab|Xenomorph Scout|55|Bio-Stim Injector|HEAL|40
+Engine Room|Corrupted Android|70|Plasma Cutter|DAMAGE_BOOST|15
+Cryo Chamber|Mutant Crewmate|50|Cryo Pack|HEAL|30
+Command Bridge|Alien Commander|100|Tactical Shield|SHIELD|20
+Reactor Core|Void Entity|130|Reactor Core Fragment|DAMAGE_BOOST|25
